@@ -2,13 +2,13 @@
 
 A business specializing in lighting and sound amplification services, likely providing professional audio-visual solutions for events, concerts, venues, or productions. The brand operates in the live events and technical production space, offering equipment and expertise in creating immersive sound and lighting experiences.
 
-Source: https://-b865540b.zappy5.app
+Source: https://example.com
 
 ---
 
 ## תאורה והגברה לאירועים בלתי נשכחים — תאורה והגברה רואי עובדיה
 
-URL: https://-b865540b.zappy5.app
+URL: https://example.com
 Description: הופכים כל חלל לחוויה ויזואלית וקולית עוצרת נשימה! ציוד מתקדם, טכנאים מנוסים והפקה מושלמת לאירועים, הופעות וכנסים. התקשרו עוד היום להפוך את האירוע שלכם לבלתי נשכח!
 
 תאורה והגברה לאירועים בלתי נשכחים — תאורה והגברה רואי עובדיה
@@ -455,7 +455,7 @@ Description: הופכים כל חלל לחוויה ויזואלית וקולית
 
 ## מערכות סאונד ותאורה חכמות לכל הפקה — תאורה והגברה רואי עובדיה
 
-URL: https://-b865540b.zappy5.app/services
+URL: https://example.com/services
 Description: מחפשים ציוד הגברה לאירועים עסקיים או תאורה מקצועית לאולמות אירועים? אנו מציעים פתרונות אודיו-ויזואליים מלאים, מעיצוב ועד ביצוע. התאימו את החבילה המושלמת לאירוע שלכם עכשיו!
 
 מערכות סאונד ותאורה חכמות לכל הפקה — תאורה והגברה רואי עובדיה
@@ -919,7 +919,7 @@ BRIEF / EVENT SPEC
 
 ## המומחים שמאחורי הסאונד והאור המושלם — תאורה והגברה רואי עובדיה
 
-URL: https://-b865540b.zappy5.app/about
+URL: https://example.com/about
 Description: עם שנים של ניסיון ויצירתיות ללא גבולות, צוות רואי עובדיה מביא תשוקה ודיוק לכל פרויקט. הכירו את האנשים שהופכים חזון טכני לקסם חי על הבמה. בואו לעבוד עם הטובים ביותר!
 
 המומחים שמאחורי הסאונד והאור המושלם — תאורה והגברה רואי עובדיה
@@ -1380,7 +1380,7 @@ Description: עם שנים של ניסיון ויצירתיות ללא גבול�
 
 ## צרו איתנו קשר ונתחיל לתכנן את החוויה — תאורה והגברה רואי עובדיה
 
-URL: https://-b865540b.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים להקפיץ את האירוע שלכם לרמה הבאה? השאירו פרטים ונחזור אליכם עם הצעת מחיר מותאמת אישית לצרכי התאורה וההגברה שלכם. החוויה המושלמת מתחילה כאן!
 
 צרו איתנו קשר ונתחיל לתכנן את החוויה — תאורה והגברה רואי עובדיה
@@ -1781,7 +1781,7 @@ Description: מוכנים להקפיץ את האירוע שלכם לרמה הב�
 
 ## מדיניות פרטיות
 
-URL: https://-b865540b.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2037,7 +2037,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-b865540b.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2302,7 +2302,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-b865540b.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2586,7 +2586,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - ההודעה התקבלה
 
-URL: https://-b865540b.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: ‏תאורה והגברה רואי עובדיה - תודה - ההודעה התקבלה
 
 תודה - ההודעה התקבלה
