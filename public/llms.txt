@@ -1,0 +1,86 @@
+# ‏תאורה והגברה רואי עובדיה — Generative Engine Optimization Map
+
+> A business specializing in lighting and sound amplification services, likely providing professional audio-visual solutions for events, concerts, venues, or productions. The brand operates in the live events and technical production space, offering equipment and expertise in creating immersive sound and lighting experiences.
+
+---
+
+## Pages
+
+### בית
+https://-b865540b.zappy5.app
+הופכים כל חלל לחוויה ויזואלית וקולית עוצרת נשימה! ציוד מתקדם, טכנאים מנוסים והפקה מושלמת לאירועים, הופעות וכנסים. התקשרו עוד היום להפוך את האירוע שלכם לבלתי נשכח!
+
+### שירותים
+https://-b865540b.zappy5.app/services
+מחפשים ציוד הגברה לאירועים עסקיים או תאורה מקצועית לאולמות אירועים? אנו מציעים פתרונות אודיו-ויזואליים מלאים, מעיצוב ועד ביצוע. התאימו את החבילה המושלמת לאירוע שלכם עכשיו!
+
+### אודות
+https://-b865540b.zappy5.app/about
+עם שנים של ניסיון ויצירתיות ללא גבולות, צוות רואי עובדיה מביא תשוקה ודיוק לכל פרויקט. הכירו את האנשים שהופכים חזון טכני לקסם חי על הבמה. בואו לעבוד עם הטובים ביותר!
+
+### צור קשר
+https://-b865540b.zappy5.app/contact
+מוכנים להקפיץ את האירוע שלכם לרמה הבאה? השאירו פרטים ונחזור אליכם עם הצעת מחיר מותאמת אישית לצרכי התאורה וההגברה שלכם. החוויה המושלמת מתחילה כאן!
+
+### תודה - ההודעה התקבלה
+https://-b865540b.zappy5.app/thank-you
+‏תאורה והגברה רואי עובדיה - תודה - ההודעה התקבלה
+
+## Legal & Policy
+
+### Privacy Policy
+https://-b865540b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-b865540b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-b865540b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-b865540b.zappy5.app/contact
+- Endpoint: https://-b865540b.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ‏תאורה והגברה רואי עובדיה
+A business specializing in lighting and sound amplification services, likely providing professional audio-visual solutions for events, concerts, venues, or productions. The brand operates in the live events and technical production space, offering equipment and expertise in creating immersive sound and lighting experiences.
+
+## Services/Products
+- תאורה
+- הגברה
+
+## Target Audience
+- מפיקי אירועים מקצועיים
+- אולמות ומקומות להופעות
+- מתכנני אירועים עסקיים
+
+## Industry
+Audio Visual & Lighting Services
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-b865540b.zappy5.app/sitemap.xml
+- Robots: https://-b865540b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-b865540b.zappy5.app/llms-full.txt
